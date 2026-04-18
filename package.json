@@ -1,0 +1,25 @@
+{
+  "name": "penni-mcp",
+  "version": "1.0.0",
+  "description": "Penni AI Bookkeeper — MCP server for Claude Desktop and Cursor. Connect your QuickBooks and manage your books through AI.",
+  "main": "server.mjs",
+  "bin": {
+    "penni-mcp": "cli.mjs"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": ["mcp", "bookkeeping", "quickbooks", "ai", "accounting", "penni", "claude", "cursor"],
+  "author": "Penni <connor@penni.so> (https://penni.so)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/penni-ai/penni-mcp"
+  },
+  "homepage": "https://penni.so",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  }
+}
